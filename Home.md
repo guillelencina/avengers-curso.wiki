@@ -2,4 +2,4 @@
 
 hola mundo
 
-Para mayor informacion dirijase al seguiente enlace [enlace](contact)
+Para mayor informacion dirijase al seguiente enlace [enlace](contactos)
